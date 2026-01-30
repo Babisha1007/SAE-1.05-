@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusiCore.</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>MusiCore.</h1>
+            <p class="sous-titre">Venez découvrir les sons qui rythment ma vie.</p>
+        </div>
+    </header>
+
+    <main></main>
+
+    <section id="contact-section">
+        <div class="form-card">
+            <h2>Parlons musique.</h2>
+            <p>J'adore découvrir de nouveaux sons. N'hésite pas à m'écrire !</p>
+            <form>
+                <div class="input-group">
+                    <label for="email">Ton Email (obligatoire) <span style="color:red">*</span></label>
+                    <input id="email" type="email" placeholder="exemple@mail.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="musique">La chanson qui tourne en boucle chez toi ?</label>
+                    <input id="musique" type="text" placeholder="Ex: Billie Eilish - Birds of a Feather">
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Un petit mot ? (obligatoire) <span style="color:red">*</span></label>
+                    <textarea id="message" rows="4" placeholder="J'ai beaucoup aimé ton analyse sur..." required></textarea>
+                </div>
+
+                <button type="button" class="btn-envoyer">Envoyer ma recommandation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 - Projet passion.</p>
+        <a href="#" id="lien-mentions">Mentions Légales</a>
+    </footer>
+
+    <div id="modal-mentions" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Mentions Légales</h2>
+            <h3>1. Éditeur</h3>
+            <p>Ce site est un projet personnel réalisé dans un cadre scolaire/étudiant.</p>
+            <p><strong>Responsable :</strong> Babisha Sathiyamoorthy</p>
+            <h3>2. Hébergement</h3>
+            <p>Site hébergé par O2switch.<br></p>
+            <h3>3. Crédits</h3>
+            <p>Les textes sont rédigés par l'auteur. Les images, soumises au droit d'auteur, sont utilisées au titre de l'exception pédagogique ou du droit de citation. Ariana Grande © Dave Meyers / Republic Records, 
+                SZA © Daniel Sannwald / RCA Records, Kendrick Lamar © Renell Medrano / pgLang </p>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
